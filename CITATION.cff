@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: Differential lipidomic profiles of 3D mammary cultures in response to the basement membrane"
+type: software
+license: MIT
+repository-code: "https://github.com/brunicardoso/lipidomics-3D-mammary-acinogenesis"
+authors:
+  - family-names: Manucci
+    given-names: Antonio Carlos
+  - family-names: Yoshinaga
+    given-names: Marcos Yukio
+  - family-names: Inague
+    given-names: Alex
+  - family-names: Miyamoto
+    given-names: Sayuri
+  - family-names: Bruni-Cardoso
+    given-names: Alexandre

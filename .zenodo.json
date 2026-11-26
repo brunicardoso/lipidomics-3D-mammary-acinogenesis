@@ -1,0 +1,15 @@
+{
+  "title": "Code and data for: Differential lipidomic profiles of 3D mammary cultures in response to the basement membrane",
+  "upload_type": "software",
+  "description": "Python scripts and input data that reproduce the statistical analyses and figure panels (Figs 1D, 2B, 3B-D, 4A, 4B, 5A, 5B and Supplementary Table S1) of Manucci et al., a lipidomic resource of EpH4 mammary epithelial cells grown in 3D with or without a reconstituted basement membrane. Code: MIT License. Data: CC BY 4.0.",
+  "creators": [
+    {"name": "Manucci, Antonio Carlos", "affiliation": "University of São Paulo"},
+    {"name": "Yoshinaga, Marcos Yukio", "affiliation": "University of São Paulo"},
+    {"name": "Inague, Alex", "affiliation": "University of São Paulo; University of California, Berkeley"},
+    {"name": "Miyamoto, Sayuri", "affiliation": "University of São Paulo"},
+    {"name": "Bruni-Cardoso, Alexandre", "affiliation": "University of São Paulo"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["lipidomics", "basement membrane", "mammary gland", "acinogenesis", "3D culture", "OPLS-DA"]
+}

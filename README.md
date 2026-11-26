@@ -50,8 +50,8 @@ Python 3.12.16, NumPy 2.5.5, SciPy 1.18.1, pandas 3.1.1, Matplotlib 3.11.2, seab
 
 ## License
 
-Code: BSD 3-Clause (`LICENSE`). Data in `data/`: CC BY 4.0.
+Code: MIT License (`LICENSE`). Data in `data/`: CC BY 4.0 (`data/LICENSE`).
 
 ## Citation and archiving
 
-Please cite the article above. Versions of this repository used for the article are tagged and can be archived on Zenodo to obtain a DOI.
+Please cite the article above. Releases of this repository are archived on Zenodo (DOI: [ZENODO DOI], added after the first release). `CITATION.cff` and `.zenodo.json` hold the citation metadata.
