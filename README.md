@@ -4,7 +4,7 @@ Code and input data for the analyses and figure panels of:
 
 > Manucci AC, Yoshinaga MY, Inague A, Miyamoto S, Bruni-Cardoso A. *Differential lipidomic profiles of 3D mammary cultures in response to the basement membrane.* Submitted to *Differentiation* (Resource Paper).
 
-Raw LC-MS/MS data: [REPOSITORY], accession [ACCESSION] (to be added on deposit).
+Raw LC-MS/MS data: Zenodo, https://doi.org/10.5281/zenodo.24659134
 
 EpH4 mammary epithelial cells grown as 3D clusters were left non-treated (nT) or treated with a reconstituted basement membrane (rBM) for 48 h (lipidomics) or 0–72 h (western blots).
 
